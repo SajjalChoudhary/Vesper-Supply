@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vesper Supply – Catalog</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top" id="top">
+  <div class="wrap bar">
+   <a href="#top" class="brand" id="brand">Vesper Supply</a>
+    <nav class="links" aria-label="Primary">
+      <a href="#catalog" id="navCatalog">Catalog</a>
+      <a href="#catalog" id="navUnder">Under $20</a>
+      <a href="#standards">Materials</a>
+      <a href="#shipping">Shipping</a>
+    </nav>
+    <div class="tools">
+      <div class="swatches" id="swatches" role="group" aria-label="Accent colour"></div>
+      <button class="icon-btn" id="themeBtn" aria-label="Switch light or dark mode">☾</button>
+      <button class="btn btn-primary" id="bagBtn" aria-label="Open shopping bag"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 7h12l1 13H5zM9 7a3 3 0 0 1 6 0"/></svg>Bag <b id="bagCount">0</b></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <i class="blob b1"></i><i class="blob b2"></i>
+  <div class="wrap hero-in">
+    <p class="rise lead-in" style="--d:0">Studio and everyday objects</p>
+    <h1 class="rise" style="--d:1">Precision hardware and tactile essentials for daily work.</h1>
+    <p class="rise sub" style="--d:2">Nine curated objects in stoneware, machined metal, botanical care and light. Filter essentials under $20, sort by price, read the full specifications, and pick the accent colour that suits your desk.</p>
+    <div class="rise hero-cta" style="--d:3">
+      <a class="btn btn-primary" href="#catalog">Browse catalog</a>
+      <button class="btn btn-ghost" id="heroUnder"></button>
+    </div>
+    <ul class="rise stats" style="--d:4"><li><b>9</b> objects</li><li><b>6</b> countries of origin</li><li><b>Free</b> shipping over $50</li></ul>
+  </div>
+</section>
+
+<section id="catalog" class="wrap catalog">
+  <div class="toolbar">
+    <div class="seg" role="group" aria-label="Show">
+      <button id="fAll" aria-pressed="true"></button>
+      <button id="fUnder" aria-pressed="false"></button>
+      <button id="fSaved" aria-pressed="false"></button>
+    </div>
+    <div class="seg" id="cats" role="group" aria-label="Category"></div>
+  </div>
+  <div class="toolbar">
+    <div class="finders">
+      <input class="field" id="search" type="search" placeholder="Search objects or materials" aria-label="Search products">
+      <select class="field" id="sort" aria-label="Sort products">
+        <option value="featured">Sort: Featured</option>
+        <option value="price-asc">Price: low to high</option>
+        <option value="price-desc">Price: high to low</option>
+        <option value="name-asc">Name: A to Z</option>
+      </select>
+    </div>
+    <div class="meta-row">
+      <span id="showing" aria-live="polite"></span>
+      <button class="link-btn" id="expandAll"></button>
+      <button class="link-btn" id="reset" hidden>Reset</button>
+    </div>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="standards" class="wrap info">
+  <h2 class="h2 reveal">How we choose what we sell</h2>
+  <div class="trio">
+    <article class="note reveal" style="--d:0"><h3>Honest materials</h3><p>Stoneware, brass, glass and aluminium. Every material is listed on its page, down to the glaze and the alloy grade.</p></article>
+    <article class="note reveal" style="--d:1"><h3>Small batches</h3><p>Our makers work in Japan, France, Sweden, Denmark, Czechia and the USA, in runs small enough to check by hand.</p></article>
+    <article class="note reveal" style="--d:2"><h3>Made to age well</h3><p>Brass darkens, ceramic wears in, wool felt softens. Each product page includes care notes so it keeps improving.</p></article>
+  </div>
+</section>
+
+<section id="shipping" class="wrap info">
+  <div class="ship reveal">
+    <div><h2 class="h2">Shipping</h2><p>Orders ship within 1–2 business days with tracking included. Flat-rate shipping is $8, and it is free once your bag passes $50.</p></div>
+    <a class="btn btn-primary" href="#catalog">Start shopping</a>
+  </div>
+</section>
+</main>
+<footer class="wrap foot">Vesper Supply · Demo store, no real orders are placed.</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Shopping bag" aria-hidden="true">
+  <div class="d-head"><h2>Shopping bag</h2><button class="icon-btn" id="closeBag" aria-label="Close shopping bag">✕</button></div>
+  <div class="d-body" id="bagBody"></div>
+  <div class="d-foot" id="bagFoot"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
